@@ -19,11 +19,15 @@ To develop the library I will use a simple data model based on the concept of Bu
 
 #####Project Structure
 
-+ root
-++ secure
-++ src
-++++ repository.php
-++ test
-++++ repository_test.php
-++ index.php
+root
+  secure
+  src
+    repository.php
+  test
+    repository_test.php
+  index.php
 
+#####Planing
+
+1. Create project structure (pending)
+2. Create basic test cases for reading and writing Buildings.
