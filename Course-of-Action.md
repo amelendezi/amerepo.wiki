@@ -30,4 +30,4 @@ root
 #####Planing
 
 1. Create project structure (pending)
-2. Create basic test cases for reading and writing Buildings.
+2. Create basic test cases for reading and writing Buildings. (pending)
