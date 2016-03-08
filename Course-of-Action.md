@@ -17,17 +17,7 @@ To develop the library I will use a simple data model based on the concept of Bu
 * Resident
 * Building Id
 
-#####Project Structure
-
-root
-  secure
-  src
-    repository.php
-  test
-    repository_test.php
-  index.php
-
 #####Planing
 
-1. Create project structure (pending)
+1. Create project structure (done)
 2. Create basic test cases for reading and writing Buildings. (pending)
