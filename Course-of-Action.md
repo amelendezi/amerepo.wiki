@@ -1,0 +1,18 @@
+###Course of Action
+
+Let´s keep it as pragmatic, easy and iterative as possible. To avoid looping into complexity to early, the approach is to create simple steps that will incrementally develop the library. So, the course of action for now:
+
+####Model
+
+To develop the library I will use a simple data model based on the concept of Buildings with Apartments. So, this means we basically have to concepts that are related by a **contains** relationship.
+
+**Building**
+* Id
+* Name
+
+**Apartment**
+* Id
+* Name
+* Owner
+* Resident
+* Building Id
