@@ -6,7 +6,3 @@ It's a PHP API that provides a repository abstraction layer for persisting data 
 
 * Create abstraction between business-layer of a web application and the data-persistence.
 * Promote a design that would allow us to make write/read actions extendable.
-
-###Course of Action
-
-1. Develop a basic repository access class that can be used by some sort of test suite.
