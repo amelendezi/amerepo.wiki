@@ -4,7 +4,7 @@ Let´s keep it as pragmatic, easy and iterative as possible. To avoid looping in
 
 ####Model
 
-To develop the library I will use a simple data model based on the concept of Buildings with Apartments. So, this means we basically have to concepts that are related by a **contains** relationship.
+To develop the library I will use a simple data model based on the concept of Buildings with Apartments. So, this means we basically have two concepts that are related by a **contains** relationship (i.e. a building contain apartments).
 
 **Building**
 * Id
@@ -16,3 +16,14 @@ To develop the library I will use a simple data model based on the concept of Bu
 * Owner
 * Resident
 * Building Id
+
+#####Project Structure
+
++ root
+++ secure
+++ src
+++++ repository.php
+++ test
+++++ repository_test.php
+++ index.php
+
