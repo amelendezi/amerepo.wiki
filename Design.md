@@ -20,7 +20,7 @@ To develop the library I will use a simple data model based on the concept of Bu
 
 ####Infrastructure
 
-** MySQL **
+**MySQL 4.5.1**
 *  Database: amerepo
 *  User: amerepouser
 *  Pass: fGP37qjthhAp9RU8
