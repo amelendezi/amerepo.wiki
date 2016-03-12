@@ -20,8 +20,8 @@ To develop the library I will use a simple data model based on the concept of Bu
 
 ####Infrastructure
 
-* MySQL
-  Database: amerepo
-  User: amerepouser
-  Pass: fGP37qjthhAp9RU8
+** MySQL **
+*  Database: amerepo
+*  User: amerepouser
+*  Pass: fGP37qjthhAp9RU8
   
