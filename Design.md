@@ -22,6 +22,6 @@ To develop the library I will use a simple data model based on the concept of Bu
 
 * MySQL
   Database: amerepo
-  User: admin
-  Pass: *****
+  User: amerepouser
+  Pass: fGP37qjthhAp9RU8
   
