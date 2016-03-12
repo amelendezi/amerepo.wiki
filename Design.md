@@ -7,15 +7,16 @@ Simple and pragmatic. Find "a" solution and then improve. Avoid the best solutio
 To develop the library I will use a simple data model based on the concept of Buildings with Apartments. So, this means we basically have two concepts that are related by a **contains** relationship (i.e. a building contain apartments).
 
 **Building**
-* Id
-* Name
+* id :: int -> primary key with a.i.
+* instanceId :: varchar (36) -> Guid
+* name :: varchar (70)
 
 **Apartment**
-* Id
-* Name
-* Owner
-* Resident
-* Building Id
+* id :: int -> primary key with a.i.
+* name :: varchar (70)
+* owner :: varchar (70)
+* resident :: varchar (70)
+* building_instanceId :: varchar (36) -> reference key to building
 
 ####Infrastructure
 
